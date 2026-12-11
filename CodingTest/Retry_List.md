@@ -12,6 +12,7 @@
 |*[**사라지는 발판**](https://school.programmers.co.kr/learn/courses/30/lessons/92345)|[풀이](./완전탐색/[프로그래머스]%20사라지는%20발판.md)|[Minimax](./완전탐색/[프로그래머스]%20사라지는%20발판.md#minimax)|
 |*[**고고학 최고의 발견**](https://school.programmers.co.kr/learn/courses/30/lessons/131702)|[풀이](./완전탐색/[프로그래머스]%20고고학%20최고의%20발견.md)||
 |*[**2차원 동전 뒤집기**](https://school.programmers.co.kr/learn/courses/30/lessons/131703)|[풀이](./완전탐색/[프로그래머스]%202차원%20동전%20뒤집기.md)||
+|*[**숫자 야구**](https://school.programmers.co.kr/learn/courses/30/lessons/451808)|[풀이](./완전탐색/[프로그래머스]%20숫자%20야구.md)|Minimax|
 |[**캠핑**](https://school.programmers.co.kr/learn/courses/30/lessons/1833)|[풀이](./완전탐색/[프로그래머스]%20캠핑.md)||
 |[**외벽 점검**](https://school.programmers.co.kr/learn/courses/30/lessons/60062)|[풀이](./완전탐색/[프로그래머스]%20외벽%20점검.md)||
 |[*카드 짝 맞추기*](https://school.programmers.co.kr/learn/courses/30/lessons/72415)|[풀이](./완전탐색/[프로그래머스]%20카드%20짝%20맞추기.md)||
