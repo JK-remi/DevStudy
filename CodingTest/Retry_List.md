@@ -97,3 +97,8 @@
 |문제|풀이|참고|
 |--|-----|-----|
 |[**보석 쇼핑**](https://school.programmers.co.kr/learn/courses/30/lessons/67258)|[풀이](./해시/[프로그래머스]%20보석%20쇼핑.md)|투포인터, 슬라이딩 윈도|
+
+# 정렬
+|문제|풀이|참고|
+|--|-----|-----|
+|[**인사고과**](https://school.programmers.co.kr/learn/courses/30/lessons/152995)|[풀이](./정렬/[프로그래머스]%20인사고과.md)||
