@@ -51,7 +51,8 @@
 |[**카운트 다운**](https://school.programmers.co.kr/learn/courses/30/lessons/131129)|[풀이](./DP/[프로그래머스]%20카운트%20다운.md)||
 |[**숫자 타자 대회**](https://school.programmers.co.kr/learn/courses/30/lessons/136797)|[풀이](./DP/[프로그래머스]%20숫자%20타자%20대회.md)|[Floyd Warshall](./알고리즘/Floyd_Warshall.md)|
 |[*억억단을 외우자*](https://school.programmers.co.kr/learn/courses/30/lessons/138475)|[풀이](./DP/[프로그래머스]%20억억단을%20외우자.md)|에라토스테네스의 체|
-|[거스름돈](https://school.programmers.co.kr/learn/courses/30/lessons/12907)|[풀이](./완전탐색/[프로그래머스]%20거스름돈.md)|[DP-Knapsack](./알고리즘/DP.md#5-대표-유형과-상태-설계-패턴)|
+|[거스름돈](https://school.programmers.co.kr/learn/courses/30/lessons/12907)|[풀이](./DP/[프로그래머스]%20거스름돈.md)|[DP-Knapsack](./알고리즘/DP.md#5-대표-유형과-상태-설계-패턴)|
+|[연속 펄스 부분 수열의 합](https://school.programmers.co.kr/learn/courses/30/lessons/161988)|[풀이](./DP/[프로그래머스]%20연속%20펄스%20부분%20수열의%20합.md)|[Kadane's Algorithm](./DP/[프로그래머스]%20연속%20펄스%20부분%20수열의%20합.md#카데인-알고리즘-kadanes-algorithm)|
 
 # 이분 탐색
 |문제|풀이|참고|
