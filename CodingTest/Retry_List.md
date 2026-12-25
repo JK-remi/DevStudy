@@ -95,6 +95,7 @@
 |[**양과 늑대**](https://school.programmers.co.kr/learn/courses/30/lessons/92343)|[풀이](./DFS_BFS/[프로그래머스]%20양과%20늑대.md)|DFS, [비트마스크](./DFS_BFS/[프로그래머스]%20양과%20늑대.md#비트마스크-풀이-정리)|
 |[**표현 가능한 이진트리**](https://school.programmers.co.kr/learn/courses/30/lessons/150367)|[풀이](./DFS_BFS/[프로그래머스]%20표현%20가능한%20이진트리.md)|DFS|
 |[*경주로 건설*](https://school.programmers.co.kr/learn/courses/30/lessons/67259)|[풀이](./DFS_BFS/[프로그래머스]%20경주로%20건설.md)|[최단 경로](./알고리즘/최단경로_알고리즘.md)|
+|[*수레 움직이기*](https://school.programmers.co.kr/learn/courses/30/lessons/250134)|[풀이](./DFS_BFS/[프로그래머스]%20수레%20움직이기.md)|BFS/DFS|
 |[부대복귀](https://school.programmers.co.kr/learn/courses/30/lessons/132266)|[풀이](./DFS_BFS/[프로그래머스]%20부대복귀.md)|BFS|
 
 # 해시
