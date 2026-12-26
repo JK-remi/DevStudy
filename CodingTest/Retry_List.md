@@ -54,6 +54,7 @@
 |[**에어컨**](https://school.programmers.co.kr/learn/courses/30/lessons/214289#fn1)|[풀이](./DP/[프로그래머스]%20에어컨.md)||
 |[*억억단을 외우자*](https://school.programmers.co.kr/learn/courses/30/lessons/138475)|[풀이](./DP/[프로그래머스]%20억억단을%20외우자.md)|에라토스테네스의 체|
 |[*상담원 인원*](https://school.programmers.co.kr/learn/courses/30/lessons/214288)|[풀이](./DP/[프로그래머스]%20상담원%20인원.md)|[DP-Knapsack](./알고리즘/DP.md#5-대표-유형과-상태-설계-패턴)|
+|[*산 모양 타일링*](https://school.programmers.co.kr/learn/courses/30/lessons/258705)|[풀이](./DP/[프로그래머스]%20산%20모양%20타일링.md)||
 |[거스름돈](https://school.programmers.co.kr/learn/courses/30/lessons/12907)|[풀이](./DP/[프로그래머스]%20거스름돈.md)|[DP-Knapsack](./알고리즘/DP.md#5-대표-유형과-상태-설계-패턴)|
 |[연속 펄스 부분 수열의 합](https://school.programmers.co.kr/learn/courses/30/lessons/161988)|[풀이](./DP/[프로그래머스]%20연속%20펄스%20부분%20수열의%20합.md)|[Kadane's Algorithm](./DP/[프로그래머스]%20연속%20펄스%20부분%20수열의%20합.md#카데인-알고리즘-kadanes-algorithm)|
 
